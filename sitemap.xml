@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://melodrift.github.io/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://melodrift.github.io/assets/media/share.jpg</image:loc>
+      <image:title>Melodrift Music Player — AMOLED Android Music Player &amp; LoopMix Automix</image:title>
+      <image:caption>Melodrift Music Player free open-source pure AMOLED black Android app with LoopMix Automix</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://melodrift.github.io/assets/screens/listen.jpg</image:loc>
+      <image:title>Melodrift Listen home screen</image:title>
+      <image:caption>Melodrift Android music player Listen screen with halftone artwork and frosted glass mini-player</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://melodrift.github.io/assets/screens/now-playing.jpg</image:loc>
+      <image:title>Melodrift Now Playing screen</image:title>
+      <image:caption>Melodrift Now Playing screen with full-bleed cover art, codec readout and radial arc dial</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://melodrift.github.io/assets/screens/library.jpg</image:loc>
+      <image:title>Melodrift Library screen</image:title>
+      <image:caption>Melodrift Library view with Playlists, Kept offline tracks and local phone audio</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/compare.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/automix.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/amoled-music-player.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/free-music-player-no-ads.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/spotify-alternative.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/download.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/best-music-player-android.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/youtube-music-client.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://melodrift.github.io/lossless-music-player.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
